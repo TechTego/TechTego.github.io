@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Categoría - TechTego</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__dot"></span>
+        <span class="brand__text"></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="categoria.html?c=streaming">Streaming</a>
+        <a href="categoria.html?c=software">Software</a>
+        <a href="categoria.html?c=ia">IA</a>
+        <a href="categoria.html?c=windows">Windows</a>
+        <a href="categoria.html?c=office">Office</a>
+        <a href="categoria.html?c=SocialMedia">SocialMedia</a>
+      </nav>
+
+      <button class="iconBtn menuBtn" id="menuBtn" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2 id="catTitle">Categoría</h2>
+        <p id="catDesc" class="muted">Productos disponibles</p>
+      </div>
+
+      <div class="grid" id="categoryProductsGrid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> </span>
+      <a class="muted" href="index.html">Volver al inicio</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>window.renderCategoryPage?.();</script>
+</body>
+</html>

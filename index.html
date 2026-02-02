@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title></title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__dot"></span>
+        <span class="brand__text"></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="categoria.html?c=streaming">Streaming</a>
+        <a href="categoria.html?c=software">Software</a>
+        <a href="categoria.html?c=ia">IA</a>
+        <a href="categoria.html?c=windows">Windows</a>
+        <a href="categoria.html?c=office">Office</a>
+        <a href="categoria.html?c=SocialMedia">SocialMedia</a>
+      </nav>
+
+      <button class="iconBtn menuBtn" id="menuBtn" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__left">
+        <h1>Tu tienda digital <span>Streaming</span>, Software e IA</h1>
+        <p>
+          Elige una categoría y verás solo los productos de esa categoría.
+          Cada producto tiene su propia página para consultar por WhatsApp.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn" href="#categorias">Ver categorías</a>
+          <a class="btn btn--ghost" id="waGeneral" href="#" target="_blank" rel="noreferrer">Consultar</a>
+        </div>
+      </div>
+
+      <div class="hero__right card">
+        <h3 style="margin:0 0 8px;">Cómo funciona</h3>
+        <ol class="steps">
+          <li>Eliges una categoría</li>
+          <li>Ves solo sus productos</li>
+          <li>Abres el producto</li>
+          <li>Consultas por WhatsApp</li>
+        </ol>
+
+        <div class="hero__badges">
+          <span class="badge">Rápido</span>
+          <span class="badge">Seguro</span>
+          <span class="badge">Soporte</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="categorias">
+    <div class="container">
+      <div class="section__head">
+        <h2>Categorías</h2>
+        <p class="muted">Haz clic y te llevará a su página.</p>
+      </div>
+
+      <div class="grid" id="categoriesGrid"></div>
+
+      <!-- Carrusel automático -->
+      <div class="section__head" style="margin-top:20px;">
+        <h2 style="margin:0 0 6px;">Productos destacados</h2>
+        <p class="muted" style="margin:0;">Se mueve automáticamente.</p>
+      </div>
+
+      <div class="carousel card" id="prodCarousel">
+        <button class="carBtn carBtn--left" id="carPrev" aria-label="Anterior">‹</button>
+
+        <div class="carViewport">
+          <div class="carTrack" id="carTrack"></div>
+        </div>
+
+        <button class="carBtn carBtn--right" id="carNext" aria-label="Siguiente">›</button>
+
+        <div class="carDots" id="carDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="contacto">
+    <div class="container">
+      <div class="section__head">
+        <h2>Contacto</h2>
+        <p class="muted">¿Dudas? Escríbeme por WhatsApp.</p>
+      </div>
+
+      <div class="contact">
+        <div class="contact__cards">
+          <div class="card">
+            <h3 style="margin:0 0 8px;">WhatsApp</h3>
+            <p class="muted" style="margin:0 0 14px;">Atención y consultas</p>
+            <a class="btn" id="waGeneral2" href="#" target="_blank" rel="noreferrer">Abrir WhatsApp</a>
+          </div>
+
+          <div class="card">
+            <h3 style="margin:0 0 8px;">Soporte</h3>
+            <p class="muted" style="margin:0 0 14px;">Ayuda con acceso y uso</p>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> </span>
+      <span class="muted">TechTego-</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>window.renderHomeCategories?.();</script>
+</body>
+</html>

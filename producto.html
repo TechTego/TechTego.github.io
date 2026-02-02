@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Producto - TechTego</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <span class="brand__dot"></span>
+        <span class="brand__text"></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="categoria.html?c=streaming">Streaming</a>
+        <a href="categoria.html?c=software">Software</a>
+        <a href="categoria.html?c=ia">IA</a>
+        <a href="categoria.html?c=windows">Windows</a>
+        <a href="categoria.html?c=office">Office</a>
+        <a href="categoria.html?c=SocialMedia">SocialMedia</a>
+      </nav>
+
+      <button class="iconBtn menuBtn" id="menuBtn" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2 id="prodTopTitle">Producto</h2>
+        <p id="prodTopPlan" class="muted"></p>
+      </div>
+
+      <div class="prodLayout">
+        <div class="card prodImage">
+          <img id="prodImg" src="" alt="Producto">
+        </div>
+
+        <div class="card prodInfo">
+          <div class="muted small">Detalle del producto</div>
+          <div class="prodInfo__name" id="prodName"></div>
+
+          <div class="prodInfo__buttons">
+            <button class="popBtn" id="btnSupport">🛠️ Soporte Técnico</button>
+            <button class="popBtn" id="btnTerms">📄 Términos / Condiciones</button>
+          </div>
+
+          <div class="prodInfo__stock">
+            <div class="muted">Consulte stock</div>
+            <a class="waBtn" id="waBtn" href="#" target="_blank" rel="noreferrer">🟢 WhatsApp</a>
+            <div class="muted small" id="waHint"></div>
+          </div>
+
+          <div class="divider"></div>
+          <a class="muted" id="backToCat" href="#">← Volver a la categoría</a>
+        </div>
+      </div>
+
+      <div style="margin-top:14px;">
+        <div class="muted" style="margin-bottom:8px;">Más productos</div>
+        <div class="rail" id="productRail"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPUP -->
+  <div class="popup" id="popup">
+    <div class="popup__backdrop" id="popupBackdrop"></div>
+    <div class="popup__box card">
+      <div class="popup__head">
+        <h3 id="popupTitle" style="margin:0;">Título</h3>
+        <button class="iconBtn" id="popupClose">✕</button>
+      </div>
+      <ul class="popupList" id="popupList"></ul>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year"></span> </span>
+      <a class="muted" href="index.html">Volver al inicio</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>window.renderProductPage?.();</script>
+</body>
+</html>
